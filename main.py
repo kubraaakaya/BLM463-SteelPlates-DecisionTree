@@ -3,7 +3,6 @@ BLM0463 Veri Madenciliğine Giriş - Proje Ödevi
 Decision Tree Algoritması ile Steel Plates Faults Veri Seti Üzerinde Hata Türü Sınıflandırması
 
 Öğrenci: Kübra Kaya
-Öğrenci No: 23360859736
 Yöntem: Decision Tree Based Methods
 Veri Seti: Steel Plates Faults - UCI Machine Learning Repository
 """
